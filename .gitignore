@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Kişisel veri ve büyük dosyalar
+veri.csv
+harf_modeli.joblib
+hand_landmarker.task
+*.indiriliyor
+rekor.txt
